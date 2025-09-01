@@ -5,7 +5,7 @@ import { Container, Row, Col } from "react-bootstrap";
 const Wrapper = styled.section`
   position: relative;
   padding: 80px 0 40px;
-  background: radial-gradient(1000px 600px at 50% -100px, rgba(210,38,38,0.15), transparent 60%);
+  background: radial-gradient(1000px 600px at 50% -100px, rgba(210,38,38,0.15), transparent 60%), #0a1420;
   z-index: 0;
 
   &::before {

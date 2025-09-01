@@ -5,6 +5,7 @@ import { Container, Row, Col } from "react-bootstrap";
 const Wrapper = styled.section`
   position: relative;
   padding: 40px 0 80px;
+  background: #0a1420;
   z-index: 0;
 
   &::before {

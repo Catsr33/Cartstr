@@ -10,6 +10,7 @@ const DEFAULT_TIER_BADGE = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3
 const Wrapper = styled.section`
   position: relative;
   padding: 60px 0 40px;
+  background: #0a1420;
   z-index: 0;
 
   &::before {

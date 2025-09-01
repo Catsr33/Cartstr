@@ -23,6 +23,22 @@ const Section = styled.section`
     background: ${({ $bgImage }) => ($bgImage ? `url(${$bgImage}) center/cover no-repeat` : 'none')};
     opacity: 0.18;
   }
+
+  /* Darken form controls for better contrast on dark backgrounds */
+  .form-control {
+    background: rgba(0, 0, 0, 0.35) !important;
+    color: #fff !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+  }
+  .form-control:focus {
+    background: rgba(0, 0, 0, 0.5) !important;
+    color: #fff !important;
+    border-color: rgba(243, 186, 47, 0.5) !important;
+    box-shadow: 0 0 0 0.2rem rgba(243, 186, 47, 0.15);
+  }
+  .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
 `;
 
 const TierGrid = styled.div`
