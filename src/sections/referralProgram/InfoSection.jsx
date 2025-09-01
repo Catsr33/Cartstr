@@ -80,7 +80,9 @@ const InfoSection = ({ bgImage }) => {
         {/* Inline referral link section (visible only when wallet connected; otherwise shows prompt) */}
         <Row className="mt-3">
           <Col xs={12}>
-            <InlineReferralGenerator />
+            <div id="referral-link-section">
+              <InlineReferralGenerator />
+            </div>
           </Col>
         </Row>
 

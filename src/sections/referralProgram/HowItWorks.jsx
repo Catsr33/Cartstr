@@ -40,6 +40,25 @@ const Wrapper = styled.section`
 
   h6 { color:#fff; font-weight:700; margin-bottom:6px; }
   p { color: rgba(255,255,255,0.75); margin:0; }
+
+  .cta-wrap { text-align: center; margin-top: 24px; }
+  .cta-btn {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #d22626, #b91c1c);
+    color: white;
+  }
+  .cta-btn:hover { background: linear-gradient(135deg, #b91c1c, #991b1b); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(210, 38, 38, 0.4); }
 `;
 
 const HowItWorks = ({ bgImage }) => {
@@ -76,6 +95,10 @@ const HowItWorks = ({ bgImage }) => {
             </div>
           </Col>
         </Row>
+
+        <div className="cta-wrap">
+          <a href="#referral-link-section" className="cta-btn">Join the Referral Program</a>
+        </div>
       </Container>
     </Wrapper>
   );
