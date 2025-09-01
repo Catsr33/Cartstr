@@ -8,6 +8,8 @@ import InfoSection from "../sections/referralProgram/InfoSection";
 import RewardsTiers from "../sections/referralProgram/RewardsTiers";
 import EarningsCalculator from "../sections/referralProgram/EarningsCalculator";
 import HowItWorks from "../sections/referralProgram/HowItWorks";
+import LeaderboardTeaser from "../sections/referralProgram/LeaderboardTeaser";
+import ReferrerFAQ from "../sections/referralProgram/ReferrerFAQ";
 
 const ReferralProgram = () => {
   useEffect(() => {
@@ -29,6 +31,12 @@ const ReferralProgram = () => {
 
       <SectionDivider />
       <HowItWorks bgImage={null} />
+
+      <SectionDivider />
+      <LeaderboardTeaser bgImage={null} />
+
+      <SectionDivider />
+      <ReferrerFAQ bgImage={null} />
 
       <SectionDivider />
       <Footer variant="v1" />
