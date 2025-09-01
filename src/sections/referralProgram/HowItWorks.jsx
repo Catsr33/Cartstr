@@ -62,6 +62,15 @@ const Wrapper = styled.section`
 `;
 
 const HowItWorks = ({ bgImage }) => {
+  const handleJoinClick = (e) => {
+    e.preventDefault();
+    const el = document.getElementById('referral-link-section');
+    if (el) {
+      const y = el.getBoundingClientRect().top + window.pageYOffset - 100;
+      window.history.pushState(null, '', '#referral-link-section');
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
+  };
   return (
     <Wrapper $bgImage={bgImage}>
       <Container>
@@ -97,7 +106,7 @@ const HowItWorks = ({ bgImage }) => {
         </Row>
 
         <div className="cta-wrap">
-          <a href="#referral-link-section" className="cta-btn">Join the Referral Program</a>
+          <a href="#referral-link-section" onClick={handleJoinClick} className="cta-btn">Join the Referral Program</a>
         </div>
       </Container>
     </Wrapper>
