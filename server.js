@@ -7,6 +7,19 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 
+// Global headers for CORS and iframe embedding
+app.use((req, res, next) => {
+  res.set({
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Methods': 'GET,POST,PUT,PATCH,DELETE,OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Requested-With',
+    'X-Frame-Options': 'ALLOWALL',
+    'Content-Security-Policy': 'frame-ancestors *'
+  });
+  if (req.method === 'OPTIONS') return res.sendStatus(204);
+  next();
+});
+
 // Serve static files from the dist directory
 app.use(express.static(path.join(__dirname, 'dist')));
 
