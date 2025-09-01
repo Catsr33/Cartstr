@@ -43,9 +43,19 @@ const Wrapper = styled.section`
   }
 
   .subtitle {
-    color: rgba(255,255,255,0.7);
+    color: rgba(255,255,255,0.85);
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  .description {
+    color: rgba(255,255,255,0.75);
+    text-align: center;
+    margin: 0 auto 26px;
+    max-width: 780px;
+    line-height: 1.7;
   }
 
   .item-title { color: #fff; font-weight: 700; margin-bottom: 8px; }
@@ -59,7 +69,11 @@ const InfoSection = ({ bgImage }) => {
         <Row className="justify-content-center">
           <Col lg={10} className="text-center">
             <h2 className="title">Referral Program</h2>
-            <p className="subtitle">Share your unique link, bring buyers, and unlock higher tiers and bonuses.</p>
+            <h3 className="subtitle">Join the $BNBMAGA Referral Campaign</h3>
+            <p className="description">
+              Turn your network into earnings. Share your unique link, invite buyers, and unlock higher tiers for up to 70% rewards.
+              Designed for KOLs and community leaders who want to collaborate and grow with $BNBMAGA.
+            </p>
           </Col>
         </Row>
 
