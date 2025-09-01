@@ -1,6 +1,7 @@
 import React from "react";
 import styled from "styled-components";
 import { Container, Row, Col } from "react-bootstrap";
+import InlineReferralGenerator from "../../components/referral/InlineReferralGenerator";
 
 const Wrapper = styled.section`
   position: relative;
@@ -59,6 +60,13 @@ const InfoSection = ({ bgImage }) => {
           <Col lg={10} className="text-center">
             <h2 className="title">Referral Program</h2>
             <p className="subtitle">Share your unique link, bring buyers, and unlock higher tiers and bonuses.</p>
+          </Col>
+        </Row>
+
+        {/* Inline referral link section (visible only when wallet connected; otherwise shows prompt) */}
+        <Row className="justify-content-center mt-3">
+          <Col lg={10}>
+            <InlineReferralGenerator />
           </Col>
         </Row>
 
